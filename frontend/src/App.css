@@ -1,0 +1,295 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fffafa;
+  color: #292929;
+}
+
+.navbar {
+  width: 100%;
+  min-height: 80px;
+  padding: 18px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #d7193f;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #d7193f;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 7px;
+  padding: 13px 22px;
+  transition: 0.3s;
+}
+
+.login-btn {
+  background: white;
+  color: #d7193f;
+  border: 1px solid #d7193f;
+}
+
+.register-btn,
+.primary-btn {
+  background: #d7193f;
+  color: white;
+}
+
+.register-btn:hover,
+.primary-btn:hover {
+  background: #a80e2d;
+  transform: translateY(-2px);
+}
+
+.hero {
+  min-height: 590px;
+  padding: 75px 9%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  background: linear-gradient(120deg, #fff1f2, #fffafa);
+}
+
+.hero-content {
+  max-width: 570px;
+}
+
+.tagline {
+  color: #d7193f;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 58px;
+  line-height: 1.15;
+  margin-bottom: 22px;
+}
+
+.hero h1 span {
+  display: block;
+  color: #d7193f;
+}
+
+.hero-description {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.secondary-btn {
+  background: white;
+  color: #d7193f;
+  border: 1px solid #d7193f;
+}
+
+.secondary-btn:hover,
+.login-btn:hover {
+  background: #fff0f2;
+}
+
+.hero-image {
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  background: #ffe0e5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.blood-circle {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: #d7193f;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 110px;
+  box-shadow: 0 20px 50px rgba(215,25,63,0.25);
+}
+
+.floating-card {
+  position: absolute;
+  bottom: 35px;
+  left: -55px;
+  background: white;
+  padding: 17px 20px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+}
+
+.floating-card span {
+  font-size: 28px;
+}
+
+.floating-card p {
+  font-size: 12px;
+  color: #777;
+  margin-top: 5px;
+}
+
+.stats {
+  display: flex;
+  gap: 50px;
+  margin-top: 45px;
+}
+
+.stats h2 {
+  color: #d7193f;
+  font-size: 28px;
+}
+
+.stats p {
+  color: #777;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.about {
+  padding: 90px 10%;
+  text-align: center;
+  background: white;
+}
+
+.about h2,
+.donate h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.about > p:last-child {
+  max-width: 750px;
+  margin: auto;
+  line-height: 1.8;
+  color: #666;
+  font-size: 16px;
+}
+
+.donate {
+  padding: 75px 20px;
+  text-align: center;
+  background: #fff1f2;
+}
+
+.donate p {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+footer {
+  background: #24151a;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+footer h2 {
+  color: #ff526e;
+  margin-bottom: 12px;
+}
+
+footer p {
+  margin-top: 10px;
+  color: #ddd;
+  font-size: 14px;
+}
+
+@media (max-width: 850px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 55px 7%;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero-buttons,
+  .stats {
+    justify-content: center;
+  }
+
+  .hero-image {
+    width: 280px;
+    height: 280px;
+  }
+
+  .blood-circle {
+    width: 190px;
+    height: 190px;
+    font-size: 80px;
+  }
+
+  .floating-card {
+    left: -10px;
+  }
+}

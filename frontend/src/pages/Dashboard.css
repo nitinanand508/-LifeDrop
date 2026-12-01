@@ -1,0 +1,156 @@
+
+.dashboard-page {
+  min-height: 100vh;
+  background: #fff5f6;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard-navbar {
+  background: white;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.dashboard-navbar h2 {
+  color: #d7193f;
+  margin: 0;
+  font-size: 26px;
+}
+
+.dashboard-navbar button {
+  background: #d7193f;
+  color: white;
+  border: none;
+  padding: 11px 24px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.dashboard-content {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.dashboard-content h1 {
+  color: #292929;
+  font-size: 32px;
+}
+
+.dashboard-subtitle {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.profile-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(100, 0, 20, 0.08);
+  max-width: 600px;
+}
+
+.profile-card h2 {
+  color: #d7193f;
+  margin-bottom: 25px;
+}
+
+.profile-details p {
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+  color: #444;
+}
+
+.profile-details strong {
+  color: #222;
+}
+
+.dashboard-loading {
+  text-align: center;
+  margin-top: 100px;
+  color: #d7193f;
+}
+
+.dashboard-error {
+  color: #d7193f;
+  font-weight: bold;
+}
+
+/* EDIT PROFILE BUTTON */
+
+.edit-profile-btn {
+  background: #d7193f;
+  color: white;
+  padding: 13px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.edit-profile-btn:hover {
+  background: #a80e2d;
+}
+
+/* EDIT PROFILE FORM */
+
+.edit-profile-form {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+.edit-profile-form label {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.edit-profile-form input,
+.edit-profile-form select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  font-size: 15px;
+  box-sizing: border-box;
+  background: white;
+}
+
+.edit-profile-form input:focus,
+.edit-profile-form select:focus {
+  outline: none;
+  border-color: #d7193f;
+}
+
+.edit-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.edit-buttons button {
+  padding: 13px 22px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  background: #d7193f;
+  color: white;
+}
+
+.edit-buttons button:last-child {
+  background: #666;
+}
+
+.edit-buttons button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
